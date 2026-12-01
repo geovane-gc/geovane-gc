@@ -57,7 +57,7 @@ reviews, architecture discussions and real production incidents, not from course
 
 I write about backend engineering, software architecture, distributed systems, AI and career growth:
 
-- ✍️ Medium: https://medium.com/@geovanegallotticazal
+- ✍️ Blog: https://geovanegc.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/geovane-gallotti-cazal/
 
 ## Let's connect
