@@ -7,8 +7,7 @@ cross-chain swaps and on-chain security.
 
 ## What I work on
 
-At **Trace Finance** I work on the digital-asset platform behind the company's stablecoin settlement
-rails, in Kotlin, across Ethereum, Base, Polygon, Solana and TRON:
+At a fintech I work on the digital-asset platform behind the company's stablecoin settlement rails, in Kotlin, across Ethereum, Base, Polygon, Solana and TRON:
 
 - **Cross-chain swaps and bridges:** provider strategies for two cross-chain aggregators, with
   parallel quoting, slippage and value-loss guards, ERC-20 allowance handling and route validation,
@@ -23,10 +22,10 @@ rails, in Kotlin, across Ethereum, Base, Polygon, Solana and TRON:
 - **Security and incident readiness:** log data classification with sink-level masking, secrets
   handling, CVE remediation, and the on-call runbook library for custody incidents.
 
-Before Trace I spent two years at **Liqi Digital Assets**, on the crypto-as-a-service platform that
-lets Itaú, one of the largest banks in Latin America, offer crypto trading to its clients. Later I
-helped build the Liqi v3 platform from scratch (NestJS, DrizzleORM, Ethers.js, Solidity), defining
-architecture standards and technology choices.
+Before that I spent two years at a digital-asset company, on a crypto-as-a-service platform that lets
+one of the largest banks in Latin America offer crypto trading to its clients. Later I helped build
+the company's next platform generation from scratch (NestJS, DrizzleORM, Ethers.js, Solidity),
+defining architecture standards and technology choices.
 
 Working with software since 2020.
 
